@@ -16,3 +16,4 @@ Today I Learned: short, practical notes on things I use while building software.
 - [Deep-copy an object](js/structured-clone.md) (js)
 - [Font size that scales with the screen](css/fluid-type.md) (css)
 - [See why a query is slow](sql/explain-analyze.md) (sql)
+- [Free disk space used by Docker](docker/reclaim-space.md) (docker)
