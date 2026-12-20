@@ -18,3 +18,4 @@ Today I Learned: short, practical notes on things I use while building software.
 - [See why a query is slow](sql/explain-analyze.md) (sql)
 - [Free disk space used by Docker](docker/reclaim-space.md) (docker)
 - [Nullsafe operator in PHP 8](php/nullsafe-operator.md) (php)
+- [Close an issue automatically from a pull request](github/close-issues-from-pr.md) (github)
