@@ -17,3 +17,4 @@ Today I Learned: short, practical notes on things I use while building software.
 - [Font size that scales with the screen](css/fluid-type.md) (css)
 - [See why a query is slow](sql/explain-analyze.md) (sql)
 - [Free disk space used by Docker](docker/reclaim-space.md) (docker)
+- [Nullsafe operator in PHP 8](php/nullsafe-operator.md) (php)
