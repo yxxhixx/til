@@ -12,3 +12,4 @@ Today I Learned: short, practical notes on things I use while building software.
 - [Reuse the last argument of the previous command](shell/last-argument.md) (shell)
 - [Pretty-print JSON from the terminal](shell/pretty-json.md) (shell)
 - [Time each phase of an HTTP request](http/curl-timing.md) (http)
+- [Give fetch a timeout](js/fetch-timeout.md) (js)
