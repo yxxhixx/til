@@ -6,3 +6,4 @@ Today I Learned: short, practical notes on things I use while building software.
 
 - [Undo the last commit but keep the changes](git/undo-last-commit.md) (git)
 - [Find the commit that broke something](git/bisect.md) (git)
+- [Delete local branches that are already merged](git/clean-merged-branches.md) (git)
