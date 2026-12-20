@@ -15,3 +15,4 @@ Today I Learned: short, practical notes on things I use while building software.
 - [Give fetch a timeout](js/fetch-timeout.md) (js)
 - [Deep-copy an object](js/structured-clone.md) (js)
 - [Font size that scales with the screen](css/fluid-type.md) (css)
+- [See why a query is slow](sql/explain-analyze.md) (sql)
