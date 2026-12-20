@@ -8,3 +8,4 @@ Today I Learned: short, practical notes on things I use while building software.
 - [Find the commit that broke something](git/bisect.md) (git)
 - [Delete local branches that are already merged](git/clean-merged-branches.md) (git)
 - [Stash new files too](git/stash-untracked.md) (git)
+- [What is using this port?](shell/port-in-use.md) (shell)
