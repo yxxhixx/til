@@ -9,3 +9,4 @@ Today I Learned: short, practical notes on things I use while building software.
 - [Delete local branches that are already merged](git/clean-merged-branches.md) (git)
 - [Stash new files too](git/stash-untracked.md) (git)
 - [What is using this port?](shell/port-in-use.md) (shell)
+- [Reuse the last argument of the previous command](shell/last-argument.md) (shell)
