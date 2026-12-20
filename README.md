@@ -14,3 +14,4 @@ Today I Learned: short, practical notes on things I use while building software.
 - [Time each phase of an HTTP request](http/curl-timing.md) (http)
 - [Give fetch a timeout](js/fetch-timeout.md) (js)
 - [Deep-copy an object](js/structured-clone.md) (js)
+- [Font size that scales with the screen](css/fluid-type.md) (css)
