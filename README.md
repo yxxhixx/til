@@ -11,3 +11,4 @@ Today I Learned: short, practical notes on things I use while building software.
 - [What is using this port?](shell/port-in-use.md) (shell)
 - [Reuse the last argument of the previous command](shell/last-argument.md) (shell)
 - [Pretty-print JSON from the terminal](shell/pretty-json.md) (shell)
+- [Time each phase of an HTTP request](http/curl-timing.md) (http)
